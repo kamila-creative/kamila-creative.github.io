@@ -164,11 +164,11 @@ h2 em, h1 em {
 .lead { color: var(--muted); font-size: 17px; max-width: 520px; }
 
 /* ---------- Hero ---------- */
-.hero { padding: 112px 0 104px; border-top: none; }
+.hero { padding: 96px 0 88px; border-top: none; }
 .hero h1 { max-width: 980px; }
 .hero-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 1.35fr 1fr;
   gap: 64px;
   align-items: center;
 }
