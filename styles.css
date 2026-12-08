@@ -695,8 +695,22 @@ section > .wrap { position: relative; z-index: 1; }
   mask-image: radial-gradient(closest-side, #000 74%, transparent);
 }
 .deco-knight { width: 270px; right: -70px; top: 150px; }
+.deco-moon { width: 250px; left: -80px; top: 70px; opacity: 0.85; }
 @media (max-width: 1100px) {
-  .deco-knight { display: none; }
+  .deco-knight, .deco-moon { display: none; }
+}
+
+/* Slow movement: each piece drifts on its own rhythm */
+@keyframes deco-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-26px); } }
+@keyframes deco-swim { 0%, 100% { transform: rotate(-4deg) translateY(0); } 50% { transform: rotate(5deg) translateY(-12px); } }
+@keyframes deco-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg) translateY(-10px); } }
+@keyframes deco-spin { to { transform: rotate(360deg); } }
+.deco-jelly { animation: deco-bob 7s ease-in-out infinite; }
+.deco-koi { animation: deco-swim 12s ease-in-out infinite; }
+.deco-knight { animation: deco-sway 9s ease-in-out infinite; }
+.deco-moon { animation: deco-spin 140s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .deco { animation: none; }
 }
 
 /* About photo with handwritten review notes */
