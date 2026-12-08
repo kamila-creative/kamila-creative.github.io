@@ -152,7 +152,7 @@ h2 {
   margin-top: 18px;
 }
 /* Italic headline words get a metallic rose-gold shine */
-h2 em, h1 em {
+h2 em, h1 em, .rose {
   background: var(--rose-gold);
   -webkit-background-clip: text;
   background-clip: text;
