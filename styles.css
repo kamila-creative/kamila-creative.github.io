@@ -10,8 +10,8 @@
   --rose-gold: linear-gradient(180deg, #f8dccf 15%, #cf8f78 90%);
   --accent-dim: rgba(232, 180, 160, 0.12);
   --red: #c9524b;
-  --serif: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --sans: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
   --max: 1180px;
   --radius: 14px;
 }
@@ -757,7 +757,7 @@ section > .wrap { position: relative; z-index: 1; }
 /* Keep the side decorations from widening the page */
 #work, #before, #approach { overflow-x: clip; }
 
-/* Schibsted Grotesk: heavier weights and tighter spacing on headings */
+/* Manrope: heavier weights and tighter spacing on headings */
 .logo { font-weight: 800; font-size: 22px; letter-spacing: -0.03em; }
 .case h3, .before-card h4, .handover h5, .role h3, .test-card h4, .static-card h4 { font-weight: 700; letter-spacing: -0.02em; }
 .case h3 { font-size: 24px; }
